@@ -119,6 +119,16 @@ href = "https://openrouter.ai/microsoft/mai-transcribe-2"
 notes = "via OpenRouter"
 upload = "mp3"
 
+[mai-transcribe-2-5]
+url = "https://openrouter.ai/api/v1"
+key = "OPENROUTER_API_KEY"
+model = "microsoft/mai-transcribe-2.5"
+vendor = "Microsoft AI"
+display_name = "MAI-Transcribe 2.5"
+href = "https://openrouter.ai/microsoft/mai-transcribe-2.5"
+notes = "via OpenRouter"
+upload = "mp3"
+
 # mistralai/voxtral-mini-transcribe on OpenRouter is the same voxtral-mini-2602 model as [voxtral-mini-transcribe-2]
 # above, but OpenRouter does not forward timestamp_granularities, so that route cannot avoid the repetition loop.
 # Run the model directly instead.
